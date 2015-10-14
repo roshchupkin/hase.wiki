@@ -7,3 +7,5 @@ HASE use cases
 # Single Site analysis
 
 # Meta Stage analysis
+
+# Regression function
