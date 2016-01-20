@@ -1,11 +1,11 @@
-HASE use cases
+##HASE use cases
 
-# Converting Data
+### Converting Data
 
-# Encoding Data 
+### Encoding Data 
 
-# Single Site analysis
+### Single Site analysis
 
-# Meta Stage analysis
+### Meta Stage analysis
 
-# Regression function
+### Regression function
