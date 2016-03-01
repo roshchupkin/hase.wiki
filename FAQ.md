@@ -24,7 +24,7 @@
 
 	* Formats: `.h5`.
 
-	Now, HASE can use only converted data. I need to do this only ones for your genotype data. HASE support PLINK and MINICAM genotype data for converting.
+	Now HASE can use only converted data. I need to do this only ones for your genotype data. HASE support PLINK and MINICAM genotype data for converting.
 
 	* Folder: during converting HASE organize itself data into three folders: `probes`, `individuals` and `genotype`. 
 
