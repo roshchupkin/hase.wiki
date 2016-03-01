@@ -1,1 +1,1 @@
-## Welcome to the hase wiki!
+## Welcome to the HASE wiki!
