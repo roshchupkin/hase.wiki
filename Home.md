@@ -1,3 +1,1 @@
-Welcome to the hase wiki!
-
-Wiki is coming soon!
+## Welcome to the hase wiki!
