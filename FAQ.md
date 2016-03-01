@@ -8,7 +8,7 @@
 
 	In case of `csv/txt` tables should have headers; first column unique subjects id; columns should be separated by tabs; columns names (except first one) unique phenotype names. 
 
-	For `npy` format, data could be saved as 2d nparray (NxM) using numpy function `np.save()`, where N-number of subjects; M-number of phenotypes. Example, `np.save('~/phenotypes/example.npy',d)`. But, it is necessary make and additional file with subjects id and phenotype names information. For example, if we have only one file with phenotypes `phen.npy`:
+	For `npy` format, data could be saved as 2d nparray (NxM) using numpy function `np.save()`, where N-number of subjects; M-number of phenotypes. Example, `np.save('~/phenotypes/example.npy',d)`. But, it is necessary make additional file with subjects id and phenotype names information. For example, if we have only one file with phenotypes `phen.npy`:
 
 	```python
 
@@ -36,7 +36,7 @@
 
 	In case of `csv/txt` tables should have headers; first column unique subjects id; columns should be separated by tabs; columns names (except first one) unique covariate names. 
 
-	For `npy` format, data could be saved as 2d nparray (NxM) using numpy function `np.save()`, where N-number of subjects; M-number of phenotypes. Example, `np.save('~/phenotypes/example.npy',d)`. But, it is necessary make and additional file with subjects id and covariate names information. For example, if we have file with covariates `covar.npy`:
+	For `npy` format, data could be saved as 2d nparray (NxM) using numpy function `np.save()`, where N-number of subjects; M-number of phenotypes. Example, `np.save('~/phenotypes/example.npy',d)`. But, it is necessary make additional file with subjects id and covariate names information. For example, if we have file with covariates `covar.npy`:
 
 	```python
 
