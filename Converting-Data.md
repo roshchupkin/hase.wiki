@@ -35,7 +35,7 @@ HASE will create **four** new folders in your output directory: genotype; probes
 
 * **genotype** folder: contains data from `dose` files, split by chunks of variants (the size of chunk defined in config file, as `CONVERTER_SPLIT_SIZE`), for example every file contains 25000 variants for every person.   
 * **individuals** folder: contains individuals id from `.dose` files 
-* **probes** folder: contains variants info from `.info` files: 'CHR', 'ID', 'distance', 'bp', 'allele1', 'allele2'. 
-* **id_genotype** folder: contains 
+* **probes** folder: contains variants info from `.info` files: 'ID' 'allele1', 'allele2', 'MAF', 'Rsq'.
+* **id_genotype** folder: contains one separate file per individual id with all genotype data from `dose` files. 
 
 ## How to use converted data 
