@@ -10,7 +10,7 @@ To convert `plink` data you need run HASE with next parameters:
 ```
 python hase.py \
 -mode converting \
--g /${path to folder with plink bed/bim/fam files}/ \ # is this folder should contain only plink genotype data 
+-g /${path to folder with plink bed/bim/fam files}/ \ # this folder should contain only plink genotype data 
 -o /${output path empty folder where you want to save converted data}/ \
 -study_name ExampleStudy \ # the name for your study 
 ```
