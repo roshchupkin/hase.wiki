@@ -1,6 +1,6 @@
 **HASE** was developed as framework for cross-investigations between several high-throughput technologies (genomics, metabolomics, proteomics, high-dimensional phenotypes etc.). 
 One of most popular usage of HASE is for genome-wide association studies (**GWAS**). 
-Therefore we provide special tool to convert genetics data to the special format, which allows easy manipulate and perform analysis with data. For advanced python users, we showed [several examples](## How to use converted data), how you can use this converted data outside HASE.
+Therefore we provide special tool to convert genetics data to the special format, which allows easy manipulate and perform analysis with data. For advanced python users, we showed [several examples](https://github.com/roshchupkin/hase/wiki/Converting-Data#how-to-use-converted-data), how you can use this converted data outside HASE.
  
 Currently HASE is able to convert PLINK and MINICAM data formats.  
 
