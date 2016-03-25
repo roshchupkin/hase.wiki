@@ -9,7 +9,7 @@ Below you can find the protocol, which we propose for usage for **every consorti
 
 
 ### Encoding Data
-In case, if you would like to perform high-dimensional GWAS analysis (more than 1000 phenotypes) it is not possible to share summary statistic or `partial derivatives` due to files size. Therefore we propose encode method (HD partial derivatives) to reduce file size and do not exchange private data. More details in [HASE](http://biorxiv.org/content/early/2016/01/21/037382). 
+In case, if you would like to perform high-dimensional GWAS analysis (more than 100 phenotypes) it is not possible to share summary statistic or `partial derivatives` due to files size. Therefore we propose encode method (HD partial derivatives) to reduce file size and do not exchange private data. More details in [HASE](http://biorxiv.org/content/early/2016/01/21/037382). 
 
 We assume that you already [converted](https://github.com/roshchupkin/hase/wiki/Converting-Data) your genotype data and your phenotype data saved in [supported format](https://github.com/roshchupkin/hase/wiki/FAQ#data-format).
 
