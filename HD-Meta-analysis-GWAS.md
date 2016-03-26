@@ -7,24 +7,6 @@ High-dimensional Meta analysis approach based on two methods:
 Below you can find the protocol, which we propose for usage for **every consortia**, which wants to use **HASE** for high or low dimensional meta-analysis.  
 ***
 
-
-### Encoding Data
-In case, if you would like to perform high-dimensional GWAS analysis (more than 100 phenotypes) it is not possible to share summary statistic or `partial derivatives` due to files size. Therefore we propose encode method (HD partial derivatives) to reduce file size and do not exchange private data. More details in [HASE](http://biorxiv.org/content/early/2016/01/21/037382). 
-
-We assume that you already [converted](https://github.com/roshchupkin/hase/wiki/Converting-Data) your genotype data and your phenotype data saved in [supported format](https://github.com/roshchupkin/hase/wiki/FAQ#data-format).
-
-To encode data, type the following command in HASE folder :
-
-```
-python hase.py \
--g ${path to converted genotype folder} \
--study_name ${name you used when converted genotype data} \
--o ${path to folder where do you want to save results} \
--ph ${path to phenotype folder} \
--mode converting 
-```
-HASE will create two directories: `encode_genotype`, `encode_phenotype`. Additionally in output folder it will save two numpy files `F.npy` and `F_inv.npy` - matrix, which were used to encode data. 
-
 ### Create mapper files
 
 To solve the issues with variances name and flipped alleles, which could arise during meta-analysis, we propose to use reference panel, which based on 1000 genome, and create `mapper` files. More details about mapper [here](https://github.com/roshchupkin/hase/wiki/FAQ). 
@@ -47,6 +29,26 @@ This script will print summary about overlapping your genotype data with referen
 * `flip_{reference panel name}_{study name}.npy` - info about flipped alleles 
 * `keys_{reference panel name}_{study name}.npy` - reference variances names 
 * `values_{reference panel name}_{study name}.npy` -info for HASE about missed variances and order  
+
+### Encoding Data
+In case, if you would like to perform high-dimensional GWAS analysis (more than 100 phenotypes) it is not possible to share summary statistic or `partial derivatives` due to files size. Therefore we propose encode method (HD partial derivatives) to reduce file size and do not exchange private data. More details in [HASE](http://biorxiv.org/content/early/2016/01/21/037382). 
+
+We assume that you already [converted](https://github.com/roshchupkin/hase/wiki/Converting-Data) your genotype data and your phenotype data saved in [supported format](https://github.com/roshchupkin/hase/wiki/FAQ#data-format).
+
+To encode data, type the following command in HASE folder :
+
+```
+python hase.py \
+-g ${path to converted genotype folder} \
+-study_name ${name you used when converted genotype data} \
+-o ${path to folder where do you want to save results} \
+-mapper ${path to mapper files folder} \
+-ph ${path to phenotype folder} \
+-mode converting 
+```
+HASE will create two directories: `encode_genotype`, `encode_phenotype`. Additionally in output folder it will save two numpy files `F.npy` and `F_inv.npy` - matrix, which were used to encode data. 
+
+
 
 ### Single Site analysis
 
