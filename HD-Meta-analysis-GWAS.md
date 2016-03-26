@@ -31,7 +31,7 @@ To solve the issues with variances name and flipped alleles, which could arise d
 
 First you need to [download](https://www.dropbox.com/s/usa8c8wbdm1wff9/1000Gp1v3.ref.gz?dl=0) reference panel from dropbox and save it in `/HASE folder/data/`
 
-If you don't want use our reference panel you are free to make your own. Check the [FAQ](https://github.com/roshchupkin/hase/wiki/FAQ) how to do this. 
+If you don't want to use our reference panel you are free to make your own. Check the [FAQ](https://github.com/roshchupkin/hase/wiki/FAQ) how to do this. 
 
 After you have reference panel in `data` folder, type the following command in HASE folder :
 
@@ -91,6 +91,7 @@ For not HD GWAS type the following command in HASE folder :
 ```
 python hase.py \
 -study_name ${name genotype #1} ${name genotype #2} ... \
+-derivatives ${path to covariates folder #1} ${path to covariates folder #2} ... \
 -mapper ${path to mapper files folder} \
 -o ${path to folder where do you want to save results} \
 -th ${t-stat threshold} \ 
