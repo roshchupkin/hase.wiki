@@ -22,7 +22,7 @@ HASE will create **three** new folders in your output directory: genotype; probe
     
 ## MINIMAC 
 
-To convert `MINIMAC` data you need run HASE with the following parameters:  
+Genotype folder should contain archived **dose** and **info** files in format: `{chunk name}.dose.gz` or `{chunk name}.info.gz`. To convert `MINIMAC` data you need run HASE with the following parameters:  
 
 ```
 python hase.py \
