@@ -7,6 +7,8 @@ High-dimensional Meta analysis approach based on two methods:
 Below you can find the protocol, which we propose for usage for **every consortia**, which wants to use **HASE** for high or low dimensional meta-analysis.  
 ***
 
+**Before running the analysis, please, make sure that you are using the most recent HASE version. Type in your HASE directory: git pull**
+***
 ### Create mapper files
 
 To solve the issues with variances name and flipped alleles, which could arise during meta-analysis, we propose to use reference panel, which based on 1000 genome, and create `mapper` files. More details about mapper [here](https://github.com/roshchupkin/hase/wiki/FAQ). 
