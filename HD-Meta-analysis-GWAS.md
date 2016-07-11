@@ -26,7 +26,10 @@ python ./tools/mapper.py \
 -o ${path to folder where do you want to save results mapper files} \
 
 ```
+Running this script could take some time. The default parameters were set to optimize it on standard computer, but if you have cluster facilities or more RAM, you can use additional parameter `-chunk`. This parameter sets how many variants from your genotype data you want to compare with refenrece panel at once. Set it to 35.000.000 to run everything in one iteration (you need around 15Gb RAM for this).
 
+There are two additional parameters about summary information. If you want to save information about mismatched SNPs, add `-mismatch_table`, it will save csv table in your save result folder. If you want to save information about flipped SNPs, add `-flipped_table`. 
+ 
 This script will print summary about overlapping your genotype data with reference panel and create three files: 
 * `flip_{reference panel name}_{study name}.npy` - info about flipped alleles 
 * `keys_{reference panel name}_{study name}.npy` - reference variances names 
