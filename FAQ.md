@@ -47,3 +47,46 @@
 	```
 
 	* Folder: in folder should be only covariate data files. Unlike phenotype folder, in covariate should be only one data file (or two, plus `info_dic.npy` if you use npy format). 
+
+### Mapper 
+#### Create mapper files
+
+To solve the issues with variances name and flipped alleles, which could arise during meta-analysis, we propose to use reference panel, which based on 1000 genome, and create `mapper` files. 
+
+First you need to [download](https://www.dropbox.com/s/usa8c8wbdm1wff9/1000Gp1v3.ref.gz?dl=0) reference panel from dropbox and save it in `/HASE folder/data/`
+
+After you have reference panel in `data` folder, type the following command in HASE folder :
+
+```
+python ./tools/mapper.py \
+-g ${path to converted genotype folder} \ 
+-study_name ${name you used when converted genotype data} \
+-o ${path to folder where do you want to save results mapper files} \
+
+```
+Running this script could take some time. The default parameters were set to optimize it on standard computer, but if you have cluster facilities or more RAM, you can use additional parameter `-chunk`. This parameter sets how many variants from your genotype data you want to compare with refenrece panel at once. Set it to 35.000.000 to run everything in one iteration (you need around 15Gb RAM for this).
+
+There are two additional parameters about summary information. If you want to save information about mismatched SNPs, add `-mismatch_table`, it will save csv table in your save result folder. If you want to save information about flipped SNPs, add `-flipped_table`. 
+ 
+This script will print summary about overlapping your genotype data with reference panel and create three files: 
+* `flip_{reference panel name}_{study name}.npy` - info about flipped alleles 
+* `keys_{reference panel name}_{study name}.npy` - reference variances names 
+* `values_{reference panel name}_{study name}.npy` -info for HASE about missed variances and order  
+
+### Reference panel
+
+The reference panel file is zip space separated table of information about variants from 1000 Genome. You can download it from [here](https://www.dropbox.com/s/usa8c8wbdm1wff9/1000Gp1v3.ref.gz?dl=0).
+```
+ID bp allele1 allele2 CHR
+rs58108140 10583 G A 1
+rs189107123 10611 C G 1
+rs180734498 13302 C T 1
+rs144762171 13327 G C 1
+1-13957 13957 TC T 1
+rs151276478 13980 T C 1
+rs140337953 30923 G T 1
+1-46402 46402 C CTGT 1
+1-47190 47190 G GA 1
+
+```
+### Exclude or include variants for analysis
