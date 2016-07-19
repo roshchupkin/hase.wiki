@@ -90,3 +90,25 @@ rs140337953 30923 G T 1
 
 ```
 ### Exclude or include variants for analysis
+
+With **HASE** it is very easy to include and(or) exclude variants for analysis. First you need to download additional file from [here]() and save it to you `${HASE path}/data/` folder together with reference panel file. 
+
+Then you just need to create `csv` file with list of included or excluded variants, based on ID or chr/bp:
+
+```
+CHR,bp
+1,1165539
+```
+or 
+
+```
+ID
+rs11260563
+rs1868230
+rs66816086
+rs13130553
+```
+All what you need now is to run HASE with additional parameters `-snp_id_inc include.csv` and (or) `-snp_id_exc exclude.csv`. 
+ 
+
+
