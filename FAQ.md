@@ -53,7 +53,7 @@
 
 To solve the issues with variances name and flipped alleles, which could arise during meta-analysis, we propose to use reference panel, which based on 1000 genome, and create `mapper` files. 
 
-First you need to [download](https://www.dropbox.com/s/usa8c8wbdm1wff9/1000Gp1v3.ref.gz?dl=0) reference panel from dropbox and save it in `/HASE folder/data/`
+First you need to [download](https://github.com/roshchupkin/hase/blob/master/data/reference_file_link.txt) reference panel from dropbox and save it in `/HASE folder/data/`
 
 After you have reference panel in `data` folder, type the following command in HASE folder :
 
@@ -75,7 +75,7 @@ This script will print summary about overlapping your genotype data with referen
 
 ### Reference panel
 
-The reference panel file is zip space separated table of information about variants from 1000 Genome. You can download it from [here](https://www.dropbox.com/s/usa8c8wbdm1wff9/1000Gp1v3.ref.gz?dl=0).
+The reference panel file is zip space separated table of information about variants from 1000 Genome. You can download it from [here](https://github.com/roshchupkin/hase/blob/master/data/reference_file_link.txt).
 ```
 ID bp str_allele1 str_allele2 CHR allele1 allele2
 rs58108140 10583 G A 1 9088027334 8320025024
