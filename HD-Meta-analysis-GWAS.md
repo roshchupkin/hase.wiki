@@ -13,7 +13,7 @@ Below you can find the protocol, which we propose for usage for **every consorti
 
 To solve the issues with variances name and flipped alleles, which could arise during meta-analysis, we propose to use reference panel, which based on 1000 genome, and create `mapper` files. More details about mapper [here](https://github.com/roshchupkin/hase/wiki/FAQ). 
 
-First you need to [download](https://www.dropbox.com/s/usa8c8wbdm1wff9/1000Gp1v3.ref.gz?dl=0) reference panel from dropbox and save it in `/HASE folder/data/`
+First you need to [download](https://github.com/roshchupkin/hase/blob/master/data/reference_file_link.txt) reference panel from dropbox and save it in `/HASE folder/data/`
 
 If you don't want to use our reference panel you are free to make your own. Check the [FAQ](https://github.com/roshchupkin/hase/wiki/FAQ) how to do this. 
 
