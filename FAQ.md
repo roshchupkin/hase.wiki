@@ -77,18 +77,20 @@ This script will print summary about overlapping your genotype data with referen
 
 The reference panel file is zip space separated table of information about variants from 1000 Genome. You can download it from [here](https://www.dropbox.com/s/usa8c8wbdm1wff9/1000Gp1v3.ref.gz?dl=0).
 ```
-ID bp allele1 allele2 CHR
-rs58108140 10583 G A 1
-rs189107123 10611 C G 1
-rs180734498 13302 C T 1
-rs144762171 13327 G C 1
-1-13957 13957 TC T 1
-rs151276478 13980 T C 1
-rs140337953 30923 G T 1
-1-46402 46402 C CTGT 1
-1-47190 47190 G GA 1
+ID bp str_allele1 str_allele2 CHR allele1 allele2
+rs58108140 10583 G A 1 9088027334 8320025024
+rs189107123 10611 C G 1 8576025794 9088027334
+rs180734498 13302 C T 1 8576025794 10752032341
+rs144762171 13327 G C 1 9088027334 8576025794
+1-13957 13957 TC T 1 10752064596096957 10752032341
+rs151276478 13980 T C 1 10752032341 8576025794
+rs140337953 30923 G T 1 9088027334 10752032341
+1-46402 46402 C CTGT 1 8576025794 1654719638777055072
+1-47190 47190 G GA 1 9088027334 9088054599082070
 
 ```
+Where `str_allele1` is string representation and `allele1` is a hash of `str_allele1`. 
+
 ### Exclude or include variants for analysis
 
 With **HASE** it is very easy to include and(or) exclude variants for analysis. First you need to download additional file from [here]() and save it to you `${HASE path}/data/` folder together with reference panel file. 
