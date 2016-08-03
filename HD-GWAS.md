@@ -36,7 +36,7 @@ python hase.py \
 For analysis of results you can run `analyser` tool, from `./tools` folder:
 
 ```
-python ./tools/analyser.py \ 
+python ./tools/analyzer.py \ 
 -r ${path to HASE output folder} \
 -o ${path to save results.csv table} \ # make sure that this folder exist
 -df ${degree of freedom of your study df=(number of individuals - number of covariates -1)}
