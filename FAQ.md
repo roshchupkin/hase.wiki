@@ -1,3 +1,12 @@
+# Table of Contents  
+[Data format](#Data format)  
+
+[Reference panel](#Reference panel)  
+
+[Exclude or include variants for analysis](#Exclude or include variants for analysis)
+
+[Missing values in phenotypes or covariates](#Missing values in phenotypes or covariates)
+
 ### Data format 
 
 1. **Phenotype data**.
@@ -112,5 +121,11 @@ rs13130553
 ```
 All what you need now is to run HASE with additional parameters `-snp_id_inc include.csv` and (or) `-snp_id_exc exclude.csv`. 
  
+### Missing values in phenotypes or covariates.
+
+**HASE** does not support missing values. It runs all phenotypes simultaneously,therefore if to drop ids with at least one missed value automatically, too many subjects or phenotypes could be excluded. 
+
+Now it is up to user to decide which phenotypes/subjects to include in study. 
+It depends on the situation, but, for example, if some phenotypes are missed for many subjects it is easy and faster to run these phenotypes separately for subset of subjects. So just to create new folder (for phenotypes or covariates) and put data with these phenotypes there. 
 
 
