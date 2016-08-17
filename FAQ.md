@@ -1,11 +1,13 @@
 # Table of Contents  
-[Data format](#Data format)  
+[Data format](#data-format)  
 
-[Reference panel](#Reference panel)  
+[Mapper](#mapper)
 
-[Exclude or include variants for analysis](#Exclude or include variants for analysis)
+[Reference panel](#reference-panel)  
 
-[Missing values in phenotypes or covariates](#Missing values in phenotypes or covariates)
+[Exclude or include variants for analysis](#exclude-or-include-variants-for-analysis)
+
+[Missing values in phenotypes or covariates](#missing-values-in-phenotypes-or-covariates)
 
 ### Data format 
 
