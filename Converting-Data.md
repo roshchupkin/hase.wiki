@@ -4,7 +4,7 @@ Therefore we provide a dedicated tool to convert genetic data to the required fo
  
 Currently, HASE is able to convert PLINK and MINIMAC data formats.  
 
-We compared HDF5 HASE format to two most popular formats for storing genetic data .bed and .bgen. Keping the number of variants fixed at 2.172.718 we changed the number of subjects. 
+We compared HDF5 HASE format with two most popular formats for storing genetic data bed and bgen. Keeping the number of variants fixed at 2.172.718 we changed the number of subjects. 
 ![HDF5 HASE format versus bed and bgen ](https://www.dropbox.com/s/2t596p9e2ejtw2s/disk_space_line.png?raw=1) 
 
 ## PLINK
