@@ -9,7 +9,7 @@
 
 [Missing values in phenotypes or covariates](#missing-values-in-phenotypes-or-covariates)
 
-[Why HDF5?](#Why HDF5)
+[Why HDF5?](#why-hdf5)
 
 ### Data format 
 
