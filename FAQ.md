@@ -9,6 +9,8 @@
 
 [Missing values in phenotypes or covariates](#missing-values-in-phenotypes-or-covariates)
 
+[Why HDF5?](#Why HDF5)
+
 ### Data format 
 
 1. **Phenotype data**.
@@ -130,4 +132,18 @@ All what you need now is to run HASE with additional parameters `-snp_id_inc inc
 Now it is up to user to decide which phenotypes/subjects to include in study. 
 It depends on the situation, but, for example, if some phenotypes are missed for many subjects it is easy and faster to run these phenotypes separately for subset of subjects. So just to create new folder (for phenotypes or covariates) and put data with these phenotypes there. 
 
+### Why HDF5? 
+In our framework we integrated the most popular data format for storing fixed datasets on filesystem without using a database engine. Hierarchical Data Format [HDF](https://www.hdfgroup.org/) consists of a set of file formats (HDF4, HDF5) designed to store and organize large amounts of data. Originally developed at the [National Center for Supercomputing Applications](http://www.ncsa.illinois.edu/) and specially optimized for I/O operations. We would like to underline that HDF is not a “new” file format, but has a 25 year history of rigorous development and optimization. 
 
+We compared HDF5 HASE format to .bed and .bgen. Keeping the number of variants fixed at 2.172.718 we changed the number of subjects. As can be seen in the Figure below, with increasing number of subjects the difference becomes more significant (2.8Gb versus 498Mb for 3000 subjects). 
+![HDF5 HASE format versus bed and bgen ](https://www.dropbox.com/s/2t596p9e2ejtw2s/disk_space_line.png?raw=1) 
+
+Importantly, there are reasons to use HDF5 that go beyond the size of storing the data. 
+
+* The HASE framework allows for performing genome-wide association studies, but is certainly not limited to genetic data. While formats such .bed and .bgen are optimized to store allele info, HDF5 does not use any a prior knowledge about data and therefore makes it compatible for other types of omics data outside of the genetics field.
+
+* HDF5 is supported by many commercial and non-commercial software platforms, including Java, MATLAB, Scilab, Octave, Mathematica, IDL, Python, R, and Julia. Potentially this allows users, familiar with any of these languages, to develop their own programs with fast omics data manipulation without knowledge about the data format itself. 
+
+* Using standard data format, compared to field/data specific, has more advantages. Many data manipulation problems are common to different research fields. The python PyTables library (http://www.pytables.org), which sits over HDF5 data format, additionally to standard compression has implemented Blosc (http://blosc.org/) algorithm, which works by dividing datasets in blocks that are small enough to fit in caches of modern processors and perform decompression there, therefore speedups computational time with compressed data by avoiding the decompression in random access memory (RAM). We did not explore this option yet, but the future HASE users could have great benefits from it. 
+
+Based on our experience with the HDF5 format we believe that it has a lot of potential for applications in the omics fields. 
