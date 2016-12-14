@@ -11,7 +11,7 @@ Below you can find the protocol, which we propose for usage for **every consorti
 ***
 ### Create mapper files
 
-To solve the issues with variances name and flipped alleles, which could arise during meta-analysis, we propose to use reference panel, which based on 1000 genome, and create `mapper` files. More details about mapper [here](https://github.com/roshchupkin/hase/wiki/FAQ). 
+To solve the issues with variants name and flipped alleles, which could arise during meta-analysis, we propose to use reference panel, which based on 1000 genome, and create `mapper` files. More details about mapper [here](https://github.com/roshchupkin/hase/wiki/FAQ). 
 
 First you need to [download](https://github.com/roshchupkin/hase/blob/master/data/reference_file_link.txt) reference panel from dropbox and save it in `/HASE folder/data/`
 
@@ -32,8 +32,8 @@ There are two additional parameters about summary information. If you want to sa
  
 This script will print summary about overlapping your genotype data with reference panel and create three files: 
 * `flip_{reference panel name}_{study name}.npy` - info about flipped alleles 
-* `keys_{reference panel name}_{study name}.npy` - reference variances names 
-* `values_{reference panel name}_{study name}.npy` -info for HASE about missed variances and order  
+* `keys_{reference panel name}_{study name}.npy` - reference variants names 
+* `values_{reference panel name}_{study name}.npy` -info for HASE about missed variants and order  
 
 ### Encoding Data
 In case, if you would like to perform high-dimensional GWAS analysis (more than 100 phenotypes) it is not possible to share summary statistic or `partial derivatives` due to files size. Therefore we propose encode method (HD partial derivatives) to reduce file size and do not exchange private data. More details in [HASE](http://biorxiv.org/content/early/2016/01/21/037382). 
@@ -148,4 +148,4 @@ python ./tools/analyzer.py \
 -df ${degree of freedom of your study df=(number of individuals - number of covariates -1)}
 ```
 
-This script will create `results.csv` table with following columns: 'RSID', 'p_value','t-stat', 'SE', 'phenotype'. 
+This script will create `results.csv` table with following columns: 'RSID','BETA', 'p_value','t-stat', 'SE', 'phenotype'. 
