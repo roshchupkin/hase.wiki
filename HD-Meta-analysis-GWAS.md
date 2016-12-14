@@ -49,7 +49,7 @@ python hase.py \
 -o ${path to folder where do you want to save results} \
 -mapper ${path to mapper files folder} \
 -ph ${path to phenotype folder} \
--mode converting 
+-mode encoding
 ```
 HASE will create two directories: `encode_genotype`, `encode_phenotype`. Additionally in output folder it will save two numpy files `F.npy` and `F_inv.npy` - matrix, which were used to encode data. 
 
