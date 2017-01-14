@@ -59,8 +59,9 @@ HASE will create two directories: `encode_genotype`, `encode_phenotype`. Additio
 
 Single site analysis means computing only partial derivatives for sharing with central site, therefore significantly reduces computational time. 
 
-Type the following command in HASE folder :
+Type the following command in HASE folder:
 
+**Notice! That you should use real phenotype and genotype for this step!**
 ```
 python hase.py \
 -g ${path to converted genotype folder} \
