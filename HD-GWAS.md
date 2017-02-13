@@ -12,6 +12,7 @@ python hase.py \
 -ph ${path to phenotype folder} \
 -cov ${path to covariates folder} \
 -th ${t-stat threshold} \
+-maf 0.0 \
 -mode regression 
 ```
 ## Run GWAS on cluster 
@@ -26,6 +27,7 @@ python hase.py \
 -cov ${path to covariates folder} \
 -th ${t-stat threshold} \
 -mode regression \ 
+-maf 0.0 \
 -node 100 $N \ # where N is number of current job, and 100 is total number of jobs. 
 -cluster "y"
 ```  
@@ -39,7 +41,6 @@ For analysis of results you can run `analyser` tool, from `./tools` folder:
 python ./tools/analyzer.py \ 
 -r ${path to HASE output folder} \
 -o ${path to save results.csv table} \ # make sure that this folder exist
--df ${degree of freedom of your study df=(number of individuals - number of covariates -1)}
 ```
 
-This script will create `results.csv` table with following columns: 'RSID', 'p_value','t-stat', 'SE', 'phenotype'. 
+This script will create `results.csv` table with following columns: 'BETA', 'MAF', 'RSID', 'p_value','t-stat', 'SE', 'phenotype'. 
