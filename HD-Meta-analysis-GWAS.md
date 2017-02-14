@@ -51,7 +51,7 @@ python hase.py \
 -ph ${path to phenotype folder} \
 -mode encoding
 ```
-HASE will create two directories: `encode_genotype`, `encode_phenotype`. Additionally in output folder it will save two numpy files `F.npy` and `F_inv.npy` - matrix, which were used to encode data. 
+HASE will create two directories: `encode_genotype`, `encode_phenotype`, `encode_individuals`. Additionally in output folder it will save two numpy files `F.npy` and `F_inv.npy` - matrix, which were used to encode data. 
 
 
 
