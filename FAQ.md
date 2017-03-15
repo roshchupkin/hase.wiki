@@ -106,7 +106,7 @@ Where `str_allele1` is string representation and `allele1` is a hash of `str_all
 
 ### Exclude or include variants for analysis
 
-With **HASE** it is very easy to include and(or) exclude variants for analysis. First you need to download additional file from [here]() and save it to you `${HASE path}/data/` folder together with reference panel file. 
+With **HASE** it is very easy to include and(or) exclude variants for analysis. First you need to download additional file from [here](https://www.dropbox.com/s/ajq6ngv1090splo/1000Gp1v3.ref_info.h5?dl=0) and save it to you `${HASE path}/data/` folder together with reference panel file. 
 
 Then you just need to create `csv` file with list of included or excluded variants, based on ID or chr/bp:
 
