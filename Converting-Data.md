@@ -7,6 +7,8 @@ Currently, HASE is able to convert PLINK, MINIMAC, VCF data formats.
 We compared HDF5 HASE format with two most popular formats for storing genetic data bed and bgen. Keeping the number of variants fixed at 2.172.718 we changed the number of subjects. 
 ![HDF5 HASE format versus bed and bgen ](https://www.dropbox.com/s/2t596p9e2ejtw2s/disk_space_line.png?raw=1) 
 
+**PLEASE REMOVE SEX CHROMOSOME FROM FOLDER BEFORE TO START CONVERTING, HASE DOES NOT WORK WITH IT**
+
 ## PLINK
 To convert `plink` data you need run HASE with the following parameters:  
 
