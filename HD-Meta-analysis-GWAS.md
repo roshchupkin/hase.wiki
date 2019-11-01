@@ -80,7 +80,7 @@ HASE will create several numpy files in output folder. These files contain parti
 **Need to share with central site**: 
 
 * all files from partial derivatives folder
-* in case of HD GWAS, files from `encode_genotype`, `encode_phenotype` and files from `probes`, `individuals` folder from converted genotype data. 
+* in case of HD GWAS, files from `encode_genotype`, `encode_phenotype` and files from `probes`, `encode_individuals` folder from converted genotype data. 
 * all mapper files
 
 **All these files do not contain private information and can not be used to extract individual level data.**  
